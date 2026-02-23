@@ -1,0 +1,5 @@
+--SELECT * FROM film;
+-- tum sutunları getirdim.
+--SELECT title, description FROM film ; 
+-- seçilen sutunları getirdim.
+--"Title " bu şekilde yazarsam büyük ve küçük harfe dikkat edecektir.
